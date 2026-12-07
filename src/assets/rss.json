@@ -583,8 +583,8 @@
     "media_type": "audio",
     "page": "Euskadi irratia",
     "page_id": 67,
-    "media_title": "Hautesle-erroldako hori ez naiz ni",
-    "media_desc": "Lara Gil Gorrotxategik gaur egun berea ez den izenez jaso du hautesle-erroldako txartela eta orain, hauteslekuan dagokion mahaiko presidentearen esku dago bere bozka eskubidea. Trans pertsonek burokraziarekin duten harremanaz hitz egin du Baipasan.",
+    "media_title": "Artaburu3D: \"Eztei-opariak egiteko ere eskatzen dizkidate\"",
+    "media_desc": "Artaburu3D proiektuaren atzean, 3D inprimaketa eta musika uztartzen dituen ekimena dago. Markel Goikolea DJ lanetan ere aritzen da, eta 3D inprimagailuarekin sortutako piezek arrakasta handia dute bere ikuskizunetan. Baina ez da horretara mugatzen: enkarguz ere egiten ditu.",
     "img": "https://cdnstorage.primeran.eus/directus/eitb/f4bb4405-8d21-4769-b650-64948e2a0dea.jpg"
   },
   "1438": {
@@ -1317,8 +1317,8 @@
     "media_type": "audio",
     "page": "Euskadi irratia",
     "page_id": 67,
-    "media_title": "Oiartzungo Iragorri hilerrian fusilatutakoen oroimenean",
-    "media_desc": "Gerra Zibila hasi orduko hasi ziren fusilamenduak. Oiartzunen 110 erahilketa egin zirela kalkulatzen da, eta bertan topatutako objektu pertsonalekin erakusketa egin dute Arizmendienean. Katti Txiki Elkarteak antolatu du.",
+    "media_title": "\"Fisioteraupeutok ez gaude ohatiletan masajeak emateko\"",
+    "media_desc": "Mirian Echazarra Euskadiko Fisioterapia Elkargoko presidentearekin aritu gara haren kargu berriaz eta erronkez.",
     "img": "https://cdnstorage.primeran.eus/directus/eitb/1e3ee441-7ec9-48fd-b432-0245a3405fd6.jpg"
   },
   "1389": {
@@ -1567,7 +1567,7 @@
     "page": "Radio Euskadi",
     "page_id": 68,
     "img": "https://cdnstorage.primeran.eus/directus/eitb/873f6e0a-5deb-48c6-b31c-e499a3ac468e.jpg",
-    "media_title": "Rayo-Athletic | Castellon-Eibar | Araski-Gernika",
+    "media_title": "Real Sociedad-Torreense",
     "media_desc": null
   },
   "1394": {
@@ -2348,7 +2348,7 @@
     "description": "Pilotari buruzko informazioa, Kepa Iribarren eskutik. ",
     "media_type": "audio",
     "img": "https://cdnstorage.primeran.eus/directus/eitb/2388d29c-07f1-499c-ab8a-379d8c38cdeb.jpg",
-    "media_title": "Lau t'erdiko finala tertulian eta Iru\u00f1ako pelotaren kongresua",
+    "media_title": "Tertulia eta jai alai ligako finalen berri",
     "media_desc": ""
   },
   "1619": {
@@ -2359,8 +2359,8 @@
     "description": null,
     "media_type": "audio",
     "img": "https://cdnstorage.primeran.eus/directus/eitb/690eedc9-3070-48cb-a629-6bf6593262a8.jpg",
-    "media_title": "IDK Gipuzkoa-Araski",
-    "media_desc": ""
+    "media_title": "Araski - Valencia",
+    "media_desc": null
   },
   "1476": {
     "rss": "https://guau.eus/series/1476/rss.xml",
@@ -2421,8 +2421,8 @@
     "description": null,
     "media_type": "audio",
     "img": "https://cdnstorage.primeran.eus/directus/eitb/dc123503-3d1d-4685-b772-9d53a7b0ec3a.jpg",
-    "media_title": "D.Alav\u00e9s-Espanyol",
-    "media_desc": ""
+    "media_title": "Levante - D.Alav\u00e9s",
+    "media_desc": null
   },
   "1574": {
     "rss": "https://guau.eus/series/1574/rss.xml",
@@ -2443,7 +2443,7 @@
     "description": null,
     "media_type": "audio",
     "img": "https://cdnstorage.primeran.eus/directus/eitb/de26b257-9b89-4cd8-aa2e-7073bcd535fd.jpg",
-    "media_title": "Baskonia-UCAM Murcia",
+    "media_title": "Coru\u00f1a - Baskonia",
     "media_desc": null
   },
   "1305": {
@@ -2605,7 +2605,7 @@
     "rss": "https://guau.eus/series/1399/rss.xml",
     "page": "Euskadi irratia",
     "page_id": 67,
-    "media_title": "Etxeberria-Zabala/Racing-Reala/Osasuna-Malaga",
+    "media_title": "Beotibarko pilota jaialdia",
     "media_type": "audio",
     "media_desc": null,
     "title": "Hiru Erregeen Mahaia",
@@ -3735,7 +3735,7 @@
   },
   "2441": {
     "rss": "https://guau.eus/series/2441/rss.xml",
-    "media_title": "Alaves-Espa\u00f1ol",
+    "media_title": "Reala-Torreense",
     "media_desc": null,
     "media_type": "audio"
   },
@@ -4566,8 +4566,8 @@
     "description": "Zientzia, teknologia eta berrikuntzari buruzko berriak Faktoria albistegian. Euskadi irratiaren edukia Guau plataforman argitaratua.",
     "media_type": "audio",
     "img": "https://cdnstorage.primeran.eus/directus/eitb/2cd9fa3a-d9a8-4997-a95d-cfbd57858395.jpg",
-    "media_title": "Sodiozko baterien onurak",
-    "media_desc": "Sodiozko bateriek eraginkortasun handiz funtzionatzen dute muturreko tenperaturetan, energiaren biltegiratzea hobetzen dute, bizitza erabilgarri luzea, eta ohiko bateriek baino sute-arrisku txikiagoa dute. CIC-EnergiGUNE sodiozko baterien ikerketa sendotzen ari da Euskadin."
+    "media_title": "2,7 gradu igo liteke munduaren tenperatura",
+    "media_desc": "Munduko gobernuek isuri kutsagarriak eta erregai fosilak baztertzen ez badituzte, nekez lortuko da munduaren tenperatura 1,5 gradu baino gutxiago ez igotzea. Eta are gehiago esan du klimaren babeserako aztarnari edo bilatzaile independenteak: \"mendea bukatzerako 2,7 gradu igo liteke munduaren tenperatura\", iaz egindako aurreikuspena baino hamarren bat gehiago. Epe luzerako asmo onak beteko balira ere, 2,1 gradu igoko litzateke tenperatura eta egoerarik onenena ere, 1,9 gradu beroagoa izango litzateke 2100. urterako."
   },
   "3365": {
     "rss": "https://guau.eus/series/3365/rss.xml",
