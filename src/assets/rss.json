@@ -3556,8 +3556,8 @@
     "description": "Podcast honetan gizarteak eta osasunak bat egiten dute helburu argi batekin: osasun sistema zaintzen, pentsatzen, laguntzen eta eraldatzen dutenei ahotsa ematea. Podcast honek elkarrizketak, hizketaldiak eta gogoetak eskainiko ditu zainketa, koordinazioa, etika eta komunitateaz, besteak beste. Era horretan, profesionalek eta erabiltzaileek dituzten erronken inguruan aritzeko hilero kaleratuko den podcasta da.",
     "media_type": "audio",
     "img": "https://cdnstorage.primeran.eus/directus/eitb/4fc489bc-4973-49f5-9197-e3e1335bfd51.jpg",
-    "media_title": "3. Osasuna sorterritik kanpo",
-    "media_desc": "Zein oztopo izaten dituzte migratzaileek osasun zerbitzuetara jotzen dutenean? Eta bereziki, emakume migratzaileek? Julia Shershneva Ikuspegiko zuzendaria, eta Unai Zabala Agintzariko zuzendariak hitz egin dute hizkuntza, kultura eta administrazio arloko oztopoez. Bi adituen arabera, kanpotik datorren norbait artatzerakoan konfiantza sortzea ezinbestekoa da, eta nondik datorren jakitea ere bai. Sistemak dituen gabeziak ere aztertu dituzte. Urtzi Laconcha Santamariak gidatu du elkarrizketa."
+    "media_title": "4. Cuidar al cuidador: sostener a quienes sostienen",
+    "media_desc": "Nork zaintzen ditu zaintzaileak? Atal honetan ikusezina bezain premiazkoa den errealitate batean jarri dugu arreta: egunero zaintzaile lanetan aritzen diren horietan. Lan karga, desgastea eta bakardadea senti dezakete egunero zaintzaile lanak egiten dituztenek; izan maila profesionalean zein familiartean. Sonia Navarro Kronikoneko arduraduna, Judith Becerra Osasun Eskolako arduraduna, eta Ra\u00fal Espada ASCUDEANeko gizarte-langilearekin hitz egin dugu laguntza-guneak sortzeko beharrari buruz, eta, gogorarazteko, besteak zaintzeak ez duela esan nahi norbere buruaz ahaztea. Zaintzen duena sostengatzea guztion ardura dela ulertzeko funtsezko tartea."
   },
   "1845": {
     "rss": "https://guau.eus/series/1845/rss.xml",
@@ -4863,5 +4863,17 @@
     "img": "https://cdnstorage.primeran.eus/directus/eitb/e9c77833-1d79-4f00-90bf-5eda7392fa68.jpg",
     "media_title": "0. Teaserra: Aho bete hortz. Alain Artetxe chef famatuaren gainberaren istorio zoroa",
     "media_desc": "Abenduaren 10ean, \u201cAho bete hortz\u201d eskainiko dizu GUAU plataformak, Alain Artetxe sukaldari famatuaren gainbeheraren istorio zoroa azaltzen dizun soinu-fikzioa. \n\nNazioartean ezaguna den sukaldari euskalduna gazteek jarraitzen duten podcast batean parte hartzera gonbidatu dute, argitaratu berri duen liburuaz hitz egiteko. Liburuak goi-mailako sukaldaritzaren egia agerian uztea du helburu. Dei anonimo batek, ordea, plagioa leporatzen dio eta Alainek kontrola galtzen du eta aurkezle gazteei oldartzen zaie. Sortzen den eskandaluak hankaz gora jarri du bere bizitza.   \n\n\"Aho bete hortz\" Lera Estudioak EITB Audiorentzat ekoiztutako soinu-fikzio bat da.\nAnjel Aldarondok idatzitakoa da gidoia eta Iker Galartza eta Sara C\u00f3zar ditu aktore nagusiak. Haritz Letek egin du taldearen zuzendaritza eta berak landu du fikzioaren soinu paisaia ere."
+  },
+  "320017": {
+    "rss": "https://guau.eus/series/320017/rss.xml",
+    "media_title": "Joateko ere aske ",
+    "media_desc": "2026ko abenduak 20, Nafarroa Arena aretoa. Jokoan, Euskal Herriko Bertsolari Txapelketaren 19. edizioaren finala. Egun osoan lan aparta egin ondoren, buruz burukoan egindako performance apurtzaile batek eman dio Txapela Lena Urbistondo bizkaitar gazteari. \nHilabetera, arrastorik utzi gabe desagertu da txapelduna. Inork ez daki zer gertatu den. Hedabideetan, sare sozialetan eta kalean denetariko hipotesiak zabaldu dira. Ertzaintza sakon ari da hipotesi bakoitza aztertzen senitartekoen eta adiskideen laguntzaz: bere borondatez desagertzea, bahiketa, hilketa, istripua... \nEz dago aurrerapausorik. Alabaina, ezezagun batek EHko Bertsozale Elkartera bidalitako pendriveak dena irauli du. Bi bertso dira. Lena bizirik dago. Zantzu berrien argitan, bertsoetan zifratuta ezkutatuta dagoen informazioari esker, txapelduna onik aurkitzeko lasterketa itogarriari ekin zaio. \n\nGUAU plataformak eskaintzen dizun \u201dJoateko ere aske\u201d audioliburua Koldo Anasagasti (Venezuela, 1954) eta Xabier Euzkitzek (Azpeitia, 1966) idatzitako lanean oinarrituta dago. Bertsolari Txapelketa Nagusiaren testu inguruan girotutako thriller psikologikoa da. Euzkitzek berak burutu du ahots gorazko irakurketa.",
+    "media_type": "audio"
+  },
+  "812": {
+    "rss": "https://guau.eus/series/812/rss.xml"
+  },
+  "876": {
+    "rss": "https://guau.eus/series/876/rss.xml"
   }
 }
