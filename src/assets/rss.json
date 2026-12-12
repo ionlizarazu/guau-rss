@@ -2422,7 +2422,7 @@
     "media_type": "audio",
     "img": "https://cdnstorage.primeran.eus/directus/eitb/dc123503-3d1d-4685-b772-9d53a7b0ec3a.jpg",
     "media_title": "Levante - D.Alav\u00e9s",
-    "media_desc": null
+    "media_desc": ""
   },
   "1574": {
     "rss": "https://guau.eus/series/1574/rss.xml",
@@ -4671,8 +4671,8 @@
   },
   "3500": {
     "rss": "https://guau.eus/series/3500/rss.xml",
-    "media_title": "Mar\u00eda S\u00e1ndez presenta  \u201cFalso nocturno\u201d",
-    "media_desc": "",
+    "media_title": "Especial Durangoko Azoka con Garazi Albizua, Jasone Osoro, Alaine Agirre y Unai Iturriaga & Sanvi",
+    "media_desc": "Durangoko Azokaren 61. edizioak 681 berrikuntza bibliografiko bildu ditu aurten. Horien artean, euskarazko eleberriak, antzerkia, poesia, komikia eta literaturako izen handien itzulpenak daude. Pompas, Papel o Tijera saioa Landako Gunean izan zen zenbait sortzaileekin hizketan. Jasone Osorok \"Tonta\" (erein) aurkeztu du, Unai Elorriaga & Sanvik \"Haur besoetakoa, izan ala ez izan\" (Xabiroria) komikiaren laugarren atala, Alaine Agirrek \"Mila hilerokoen erreka\" (elkar) ETA Garazi Albizuak \"Joana Albretekoa\" (Nabarralde) eleberri grafikoa-",
     "media_type": "audio",
     "title": "Pompas, papel o tijera",
     "description": "Un programa sobre literatura.",
